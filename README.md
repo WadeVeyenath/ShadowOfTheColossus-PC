@@ -314,3 +314,13 @@ java -jar target/ShadowOfTheColossus-PC.jar
 ```
 
 Open http://localhost:8080 in your browser. Done!
+
+
+## ⚙️ Stability
+- `main`: development branch, unstable
+- Tagged release: production-ready
+## 🤝 Contributing
+Please follow code style. Add unit tests for new features.
+## 📄 License
+![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)
+[Apache-2.0](https://apache.org/licenses/LICENSE-2.0)
