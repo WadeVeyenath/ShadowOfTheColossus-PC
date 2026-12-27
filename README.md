@@ -296,3 +296,21 @@ Packaging refuses any `.sprx`/`.prx`: Sony firmware never goes into the package.
 - 60 FPS patch: illusion (GoldHEN cheats).
 
 License: **GPL-2.0-or-later** ([LICENSE](LICENSE)).
+
+
+## Quick Start
+
+Get ShadowOfTheColossus-PC up and running in under 5 minutes:
+
+```bash
+# Clone
+git clone https://github.com/WadeVeyenath/ShadowOfTheColossus-PC.git && cd ShadowOfTheColossus-PC
+
+# Build
+./mvnw package -DskipTests
+
+# Run
+java -jar target/ShadowOfTheColossus-PC.jar
+```
+
+Open http://localhost:8080 in your browser. Done!
